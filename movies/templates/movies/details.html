@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<!--after switching language mode to html we can use this shortcut dl>(dt+dd)*3 to create a list block-->
+<dl>
+    <dt>title</dt>
+    <dd>{{movie.title}}</dd>
+    <dt>Genre</dt>
+    <dd>{{movie.genre}}</dd>
+    <dt>Stock</dt>
+    <dd>{{movie.number_in_stock}}</dd>
+    <dt>Rate</dt>
+    <dd>{{movie.daily_rate}}</dd>
+</dl>
+{% endblock content %}
+

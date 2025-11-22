@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+<!--table.table>thead>tr>th*4  table.tdbody.tr.td*4 we can use these shortcuts to generate a table -->
+{% block content %}
+    <table class="table table-bordered table-hover">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Genre</th>
+                <th>Stock</th>
+                <th>Daily Rate</th> 
+            </tr>
+        </thead>
+        <tbody>
+        {% for  movie in movies %}
+            <tr>
+                <td>
+                   </td>
+                <td>{{movie.genre}}</td>
+                <td>{{movie.number_in_stock}}</td>
+                <td>{{movie.daily_rate}}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+        </thead>
+    </table>
+{% endblock %}
+ <!--<a href="/movies/{{movie.id}}">{{movie.title}}</a> -->
+                    <!-- there is a better way to reference this url using name  -->
+                  <!--  <a href="{% url 'movie_details' movie.id %}">{{movie.title}}</a> -->
+                
+<!--
+SHARING TEMPLATES
+Instead of saving the base template into the movies folder we save it in a new folder that
+we create named template in the root of the app.
+Then we need to add the path of this new folder in the templates dir setting of the settings.py file
+-->

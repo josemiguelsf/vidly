@@ -1,0 +1,11 @@
+[MESSAGES CONTROL]
+disable = 
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    missing-final-newline,
+    wrong-import-order,
+    invalid-str-returned,
+    no-name-in-module
+
+generated-members=objects,DoesNotExist,MultipleObjectsReturned
